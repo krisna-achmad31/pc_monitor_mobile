@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "528805653000",
+    "firebase_url": "https://monitoringproject-b79fc-default-rtdb.firebaseio.com",
+    "project_id": "monitoringproject-b79fc",
+    "storage_bucket": "monitoringproject-b79fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:528805653000:android:dd3914f8f4c6dbae8e3fbd",
+        "android_client_info": {
+          "package_name": "com.kris.mobile_monitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChEm1zT_TDuuTX0np2K6bvn045jlw3uUQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
