@@ -4,6 +4,8 @@ import 'package:http/http.dart' as http;
 class AIService {
   static const apiKey = "YOUR_API_KEY_HERE";
 
+
+
   static Future<String> getInsight({
     required int cpu,
     required double ramPercent,
